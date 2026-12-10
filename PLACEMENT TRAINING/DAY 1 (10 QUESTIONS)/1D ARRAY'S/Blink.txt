@@ -1,0 +1,19 @@
+1. Read and print array elements.
+
+2. Find the sum of array elements.
+
+3. Find the average of array elements
+
+4. Find the largest element in an array
+
+5. Find the smallest element in an array.
+
+6. Find the second-largest element
+
+7. Count even and odd numbers.
+
+8 . Count positive and negative numbers.
+
+9. Reverse an array.
+
+10. Copy one array into another.

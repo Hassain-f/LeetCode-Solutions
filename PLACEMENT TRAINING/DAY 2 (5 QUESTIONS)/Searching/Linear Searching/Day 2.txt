@@ -1,0 +1,15 @@
+Day 2
+
+Linear Search
+
+1. Write a program to search for a given element in a array using Linear Search.
+
+2. Write a program to find the position of a specified element in a array.
+
+3. Write a program to check whether a given element is present or absent in a array.
+
+4. Write a program to count the occurrences of a given element in a array using Linear Search.
+
+5. Write a program to find and display all the positions of a given element in a
+
+array.
